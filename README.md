@@ -1,5 +1,29 @@
 # 💫 About Me:
-I’m currently pursuing BCA <br>And interested in collaborating. Please let me know the scope of work<br>Yes, I can help if it’s related to my skills. Please let me know the details<br>Sure! What would you like to know?<br>I’m a BCA student who loves learning new tech stuff
+
+👋 Hi, I'm Amit Yadav!
+
+🎓 I'm a BCA student at Inmantec Institution, passionate about technology and software development.
+
+💻 Currently focused on Frontend Development and exploring Full Stack Development.
+
+🚀 I enjoy building real-world projects and turning ideas into practical applications.
+
+🤖 Exploring Artificial Intelligence, Backend Development, Cybersecurity, and Linux.
+
+🛠️ Tech Stack:
+- HTML5, CSS3, JavaScript
+- React.js
+- Node.js & Express.js
+- SQLite
+- Git & GitHub
+
+🌟 Featured Project: **Learnova – Learn Anything With AI**, an AI-powered educational platform.
+
+🤝 Open to collaboration, learning opportunities, and interesting projects.
+
+🎯 My Goal: To become a skilled Full Stack Developer and build meaningful technology.
+
+**"Keep Learning. Keep Building. Keep Growing."**
 
 
 # 💻 Tech Stack:
